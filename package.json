@@ -41,7 +41,7 @@
     "highlight.js": "10.7.3",
     "jquery": "3.7.1",
     "jquery-colorbox": "1.6.4",
-    "lodash": "^4.17.21"
+    "lodash": "^4.17.23"
   },
   "devDependencies": {
     "cspell": "^7.3.8",
